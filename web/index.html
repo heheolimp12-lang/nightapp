@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b0b0d">
+    <title>NC Platform</title>
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app">
+
+        <header class="header">
+            <div class="brand">NC<span> PLATFORM</span></div>
+            <div class="avatar" id="avatar">N</div>
+        </header>
+
+        <main>
+            <section class="balance-card">
+                <div class="muted">ВАШ БАЛАНС</div>
+                <div class="balance" id="balance">0 NC</div>
+                <div class="username" id="username">Загрузка профиля...</div>
+            </section>
+
+            <section class="section" id="page-content">
+                <h2>Главная</h2>
+                <p>Добро пожаловать в NC Platform!</p>
+            </section>
+        </main>
+
+        <nav class="navigation">
+            <button data-page="leaders">🏆<small>Лидеры</small></button>
+            <button data-page="market">🛍️<small>Маркет</small></button>
+            <button data-page="games">🎮<small>Игры</small></button>
+            <button data-page="wallet">👛<small>Кошелёк</small></button>
+            <button data-page="other">📦<small>Прочее</small></button>
+            <button data-page="friends">👥<small>Друзья</small></button>
+        </nav>
+
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
+

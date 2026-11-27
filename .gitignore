@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+logs/
+node_modules/
+.vercel/
+*.bak
+*.backup
+web/css/style.cs
